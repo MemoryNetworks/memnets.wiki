@@ -1,6 +1,6 @@
 ### Use Library to select models 
 
-if the MemNets app is open, click on Library (Book) icon in MemNets app to switch to other models directly w/o having to run separate main class 
+if the MemNets app is open, click on the *Library* (Book) icon to switch to other models directly w/o having to run separate main class 
 
 ### Script editor issue with JavaFX 11+ 
 
