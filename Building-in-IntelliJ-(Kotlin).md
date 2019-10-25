@@ -19,4 +19,4 @@ You must manually build memnets-kotlin.jar in IntelliJ using these steps
 
 
 
-*BIG NOTE: if sync build.sbt with IntelliJ after these steps, need to start at 2 again*
+*NOTE: if sync build.sbt with IntelliJ after these steps, need to start at 2 again*
