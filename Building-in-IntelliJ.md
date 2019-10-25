@@ -10,8 +10,8 @@
    - make sure Project JDK matches fxVersion in project/Build.scala
    - finish
 3. Will take about 1-2 min to parse and create 
-   - content of Build tab at bottom show "memnet syning"
-4. Upon successful completion, should be able to open "memnet [memnet-root]" to see lots of modules
+   - content of *Sync* tab at bottom show *memnet syncing*
+4. Upon successful completion, should be able to open *memnet [memnet-root]* to see lots of modules
 5. Build
 6. In fx module
    - src/main/scala/memnets/fx/demo/DemosFX.scala 
