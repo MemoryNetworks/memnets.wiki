@@ -12,8 +12,8 @@ You must manually build memnets-kotlin.jar in IntelliJ using these steps
    -  e.g., *src\main\kotlin\memnets\demo.fx\KCustomDemoFX.kt*
 6. at top will set *Kotlin not configured*, click *Configure* on top right
 7. select *Java* from *Configure* drop-down
-8. can say *any module using kotlin* or just *kotlin* module (single module may cause less IDE background work)
-9. IntelliJ will add \lib to root dir with Kotlin runtime
+8. can say *any module using kotlin* or just *kotlin* module
+9. IntelliJ will add *\lib* to root dir with Kotlin runtime
 10. now can right-click to run kotlin any Dsl...DemoFX in IntelliJ
     -  if JAVAFX11, still need to use VM options in *Edit Configurations* (see java11 runtime args)
 
