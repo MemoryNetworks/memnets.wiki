@@ -1,4 +1,4 @@
-### Select other models to run in App
+### Use Library to select models 
 
 if the MemNets app is open, click on Library (Book) icon in MemNets app to switch to other models directly w/o having to run separate main class 
 
