@@ -18,4 +18,4 @@
    - Right-click on any _FX object and select *Run ...*
 
 
-*The IntelliJ SBT support is outstanding! NOTE: tested using IntelliJ IDEA 2019.2.3* 
+*The IntelliJ SBT support is outstanding! NOTE: tested using IntelliJ IDEA Community 2019.2.3* 
