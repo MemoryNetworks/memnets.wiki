@@ -7,7 +7,7 @@
    - *sbt* selected  
 3. Import Project (page 2)
    - can keep all defaults except JDK
-   - make sure Project JDK matches fxVersion in [project/Build.scala](https://github.com/MemoryNetworks/memnets/blob/master/project/Build.scala)
+   - make sure Project JDK matches fxVersion in your **local** [project/Build.scala](https://github.com/MemoryNetworks/memnets/blob/master/project/Build.scala)
    - finish
 3. Will take about 1-2 min to parse and create 
    - content of *Sync* tab at bottom show *memnet syncing*
