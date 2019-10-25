@@ -23,7 +23,7 @@
 ### or Right-click to run
 
 1.  navigate in the left *Project* window to your **local** [demo directory](https://github.com/MemoryNetworks/memnets/blob/master/fx/src/main/scala/memnets/fx/demo)
-2.  open file and right-click to *Run* any object in *DemosFX.scala* or any *Dsl_.scala* 
+2.  open file and right-click to *Run* any object in *DemosFX.scala* or any *Dsl_FX.scala* 
      -  if javafx missing, you'll see something like: *java.lang.NoClassDefFoundError: javafx/application/Application*
      -  still need *Run -> Edit Configurations...*
      -  created *Application/LorentFX* for you and just need to paste in *VM options* above 
