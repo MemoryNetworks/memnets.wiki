@@ -18,4 +18,4 @@ You must manually build memnets-kotlin.jar in IntelliJ using these steps
     -  if JAVAFX11, still need to use VM options in "Edit Configurations" (see java11 runtime args)
 
 
-BIG NOTE : if sync build.sbt w/ IntelliJ after these steps, need to start at 2 again 
+*BIG NOTE : if sync build.sbt w/ IntelliJ after these steps, need to start at 2 again*
