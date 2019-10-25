@@ -1,8 +1,8 @@
-The kotlin project in build.sbt will build EMPTY jar
+The kotlin project in build.sbt will build EMPTY ja
 
 You must manually build memnets-kotlin.jar in IntelliJ using these steps
 
-0. Follow the steps in "Building with IntelliJ"
+0. Follow the steps to [build kotlin](https://github.com/MemoryNetworks/memnets/wiki/Building-in-IntelliJ) 
 
 1. kotlin module and dependencies/libs are all setup (except for Kotlin runtime)
 2. open File -> Project Setting -> Modules
