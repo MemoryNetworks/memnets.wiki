@@ -27,3 +27,5 @@
      -  if javafx missing, you'll see something like: *java.lang.NoClassDefFoundError: javafx/application/Application*
      -  still need *Run -> Edit Configurations...*, but IDE created *Application/LorentFX* 
      -  need to paste in *VM options* above 
+
+*NOTE: don't currently have a good/clean way to share the downloaded javafx jars SBT uses to the `--module` directory java needs at runtime.  Suggestions welcome*
