@@ -12,4 +12,4 @@ try re-running the script.
 
 in most cases, you can get past fx errors and still successfully run a script with javafx dependencies  
 
-*Big caveat: you can't directly reference javafx...  you must use scalafx api*
+*Big caveat: you can't directly reference javafx...  you must use the scala api for javafx*
