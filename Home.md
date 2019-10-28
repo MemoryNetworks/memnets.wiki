@@ -10,3 +10,7 @@ We'll be adding more information here on how to use the framework soon
 2.  FX demos in Kotlin at [fx/demo](https://github.com/MemoryNetworks/memnets/tree/master/kotlin/src/main/kotlin/memnets/fx/demo)
 3.  Swing/Awt demos in Java at [awt/demo](https://github.com/MemoryNetworks/memnets/tree/master/awt/src/main/java/memnets/awt/demo)  
 4.  SWT+OpenGL demos in Scala at [lwjgl/demo](https://github.com/MemoryNetworks/memnets/tree/master/lwjgl/src/main/scala/memnets/lwjgl/demo)  
+5.  Scientific library *(UI agnostic)* at [models/StandardLibrary.scala](https://github.com/MemoryNetworks/memnets/blob/master/models/src/main/scala/memnets/models/StandardLibrary.scala)
+6.  Free game demos at [games/FreeGamesFX.scala](https://github.com/MemoryNetworks/memnets/blob/master/fx/src/main/scala/memnets/fx/games/FreeGamesFX.scala)
+7.  Community library at [models/CommunityLibrary.scala](https://github.com/MemoryNetworks/memnets/blob/master/models/src/main/scala/memnets/models/CommunityLibrary.scala)
+
