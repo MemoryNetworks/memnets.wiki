@@ -15,4 +15,5 @@ You can find pages for the structure of this project, building in IntelliJ, and 
 *NOTE: most of the demos/examples provide access to [models/StandardLibrary.scala](https://github.com/MemoryNetworks/memnets/blob/master/models/src/main/scala/memnets/models/StandardLibrary.scala)
 , e.g., running LorentFX, JLorentz, or LorentzGL will all allow you to select other models.  The games are only in FX*
 
-*We'll be adding more information here on how to use the framework+app soon*
+
+We'll be adding more information here on how to use the framework+app soon
