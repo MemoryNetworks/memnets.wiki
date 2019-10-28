@@ -19,6 +19,7 @@
 --add-exports=javafx.graphics/com.sun.javafx.css=ALL-UNNAMED
 --add-exports=javafx.graphics/com.sun.javafx.geom=ALL-UNNAMED   
 ```
+*this is a work-around for not properly supporting java modules*
 
 ### or Right-click to run
 
