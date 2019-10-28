@@ -12,4 +12,4 @@ You can find pages for the structure of this project, building in IntelliJ, and 
 6.  Free game demos at [games/FreeGamesFX.scala](https://github.com/MemoryNetworks/memnets/blob/master/fx/src/main/scala/memnets/fx/games/FreeGamesFX.scala)
 7.  Community library at [models/CommunityLibrary.scala](https://github.com/MemoryNetworks/memnets/blob/master/models/src/main/scala/memnets/models/CommunityLibrary.scala)
 
-*We'll be adding more information here on how to use the framework soon*
+*We'll be adding more information here on how to use the framework+app soon*
