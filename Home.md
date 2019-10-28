@@ -2,8 +2,6 @@
 
 You can find pages for the structure of this project, building in IntelliJ, and other topics on the right.
 
-We'll be adding more information here on how to use the framework soon
-
 ### Examples
 
 1.  FX demos in Scala at [fx/demo](https://github.com/MemoryNetworks/memnets/tree/master/fx/src/main/scala/memnets/fx/demo)
@@ -14,3 +12,4 @@ We'll be adding more information here on how to use the framework soon
 6.  Free game demos at [games/FreeGamesFX.scala](https://github.com/MemoryNetworks/memnets/blob/master/fx/src/main/scala/memnets/fx/games/FreeGamesFX.scala)
 7.  Community library at [models/CommunityLibrary.scala](https://github.com/MemoryNetworks/memnets/blob/master/models/src/main/scala/memnets/models/CommunityLibrary.scala)
 
+*We'll be adding more information here on how to use the framework soon*
